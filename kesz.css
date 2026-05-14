@@ -1,0 +1,81 @@
+header{
+    background-color: rgb(133, 238, 203);
+    color: rgb(255, 252, 247);
+    text-align: center;
+    grid-area: h;
+    margin: 0px;
+}
+nav{
+    background-color: rgb(77, 201, 159);
+    text-align: center;
+    grid-area: n;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0px;
+    align-content: center;
+}
+main{
+    background-image: url(utazasi_iroda/kepek/images.jpg);
+    background-size: cover;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-areas: "h h h"
+                         "n n n"
+                         "a s s"
+                         "f f f";
+    grid-template-columns: 1fr 1fr 1fr;
+}
+aside{
+    border-radius: 15px;
+    background-color: white;
+    grid-area: a;
+    padding: 6px;
+}
+section{
+    background-color: white;
+    border-radius: 15px;
+    grid-area: s;
+    padding: 10px;
+}
+img{
+    width: 100%;
+    border-radius: 15px;
+}
+footer{
+    background-color: rgb(152, 248, 216);
+    color: wheat;
+    grid-area: f;
+}
+h1{
+    color: rgb(255, 251, 244);
+    size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+    padding: 18px;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 10px;
+    font-size: 16px;
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+}
+li{
+    text-align: center;
+}
+h2{
+    font-size: 26px;
+    color: black;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    margin: 12px;
+}
